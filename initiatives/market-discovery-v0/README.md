@@ -12,6 +12,9 @@ It connects three previously separate but related questions:
 
 - [`EXISTING_CONTEXT.md`](EXISTING_CONTEXT.md) — trace of prior decisions, acquisition/turnaround criteria, long-horizon human+AI capability vision, economic discipline and market-discovery assumptions.
 - [`PLAN.md`](PLAN.md) — Market Discovery v0 experiment plan, claims, falsifiers, sources, funnel, economics, gates and first execution sequence.
+- [`harness-adoption.yaml`](harness-adoption.yaml) — pinned scientific/pedagogical harness dependency and local extensions.
+- [`PEDAGOGY_AND_LEAN.md`](PEDAGOGY_AND_LEAN.md) — human-understanding, minimum-sufficient-mechanism and workflow-ablation rules.
+- [`evidence/RUN-001-public-data-to-two-prospects.md`](evidence/RUN-001-public-data-to-two-prospects.md) — first public-data micro-run; screens a high-signal industrial cohort and retains Velec Systems / Velec Group and Corse Composites Aéronautiques as two review-required discovery candidates.
 
 ## Governing principle
 
@@ -25,6 +28,6 @@ Acquisition/transition analysis and market-demand analysis may share evidence, b
 
 ## Status
 
-**Phase 0 — baseline and plan under review.**
+**Phase 1 micro-run under review.**
 
-No claim of market validation has been made yet.
+RUN-001 found two evidence-backed interview candidates using public sources without a paid prospecting database. This is **not** market validation: no discovery interview, willingness-to-pay evidence, commercial proposal or pilot has yet occurred. G1 is passed for the micro-run; G2 remains provisional until review.
